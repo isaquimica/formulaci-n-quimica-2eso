@@ -1,0 +1,1468 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260510142840LAYUJV</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260510142840JO148S</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>FORMULACIÓN QUÍMICA</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Aprendizaje digital, colaborativo y competencial.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Isabel Segado Ternero</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Situación de Aprendizaje para trabajar la formulación química en 2.º ESO mediante herramientas digitales, actividades colaborativas y evaluación competencial.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778415781181</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mozqu6zu-i3syhompf</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Inicio</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Inicio</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Inicio</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Inicio</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozqu6zu-i3syhompf</odePageId>
+      <odeBlockId>block-1778408541582-0wld8bwos</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozqu6zu-i3syhompf</odePageId>
+          <odeBlockId>block-1778408541582-0wld8bwos</odeBlockId>
+          <odeIdeviceId>idevice-1778408541578-x4elk4vbu</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1 data-start="663" data-end="697" style="text-align: center;">FORMULACIÓN QUÍMICA — 2.º ESO</h1>
+<p>Bienvenidos a esta Situación de Aprendizaje sobre formulación química. A lo largo de este proyecto aprenderemos a formular y nombrar compuestos químicos utilizando herramientas digitales, actividades colaborativas y metodologías activas.</p>
+<p>El alumnado desarrollará competencias científicas y digitales mediante actividades dinámicas, motivadoras y adaptadas al nivel educativo.</p>
+<p style="text-align: center;"><img src="{{context_path}}/content/resources/Imagen 1.png" title="TABLA PERIÓDICA Y MOLÉCULAS" width="556" height="372" alt="" /><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778408541578-x4elk4vbu","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1 data-start=\"663\" data-end=\"697\" style=\"text-align: center;\">FORMULACIÓN QUÍMICA — 2.º ESO</h1>\n<p>Bienvenidos a esta Situación de Aprendizaje sobre formulación química. A lo largo de este proyecto aprenderemos a formular y nombrar compuestos químicos utilizando herramientas digitales, actividades colaborativas y metodologías activas.</p>\n<p>El alumnado desarrollará competencias científicas y digitales mediante actividades dinámicas, motivadoras y adaptadas al nivel educativo.</p>\n<p style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/Imagen 1.png\" title=\"TABLA PERIÓDICA Y MOLÉCULAS\" width=\"556\" height=\"372\" alt=\"\" /><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mozqu6zu-i3syhompf</odePageId>
+      <odeBlockId>block-1778409039196-3dkt8wdl3</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozqu6zu-i3syhompf</odePageId>
+          <odeBlockId>block-1778409039196-3dkt8wdl3</odeBlockId>
+          <odeIdeviceId>idevice-1778409039191-u1r3pnowl</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozqu6zy-y68hybno6</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación del proyecto</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozqu6zy-y68hybno6</odePageId>
+      <odeBlockId>block-1778409602648-56j0trg09</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozqu6zy-y68hybno6</odePageId>
+          <odeBlockId>block-1778409602648-56j0trg09</odeBlockId>
+          <odeIdeviceId>idevice-1778409602642-k7scopa46</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1 style="text-align: center;">PRESENTACIÓN DEL PROYECTO</h1>
+<p>Esta Situación de Aprendizaje está dirigida al alumnado de 2.º ESO en la materia de Física y Química.</p>
+<p>El proyecto trabajará la formulación química mediante herramientas digitales y metodologías activas que favorezcan el aprendizaje autónomo, el trabajo cooperativo y el uso responsable de las tecnologías digitales.</p>
+<h2><br /></h2>
+<h2>Objetivos</h2>
+<ul>
+<li>Comprender la formulación química básica.</li>
+<li>Utilizar herramientas digitales educativas.</li>
+<li>Trabajar de forma cooperativa.</li>
+<li>Elaborar materiales digitales.</li>
+<li>Utilizar la tecnología de forma responsable y segura.<br /></li>
+</ul>
+<h2>Metodología<br /></h2>
+<p>La metodología será activa, participativa y competencial. El alumnado trabajará mediante explicaciones guiadas, actividades interactivas, trabajo cooperativo, recursos digitales y elaboración de productos propios.</p>
+<p>Se fomentará la autonomía, la creatividad, la colaboración entre iguales y la reflexión sobre el propio aprendizaje.</p>
+<p style="text-align: center;"><img src="{{context_path}}/content/resources/imagen 2.png" width="544" height="353" alt="Alumnado realizando actividades experimentales y colaborativas en el aula de Física y Química mediante metodologías activas y recursos digitales." /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778409602642-k7scopa46","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1 style=\"text-align: center;\">PRESENTACIÓN DEL PROYECTO</h1>\n<p>Esta Situación de Aprendizaje está dirigida al alumnado de 2.º ESO en la materia de Física y Química.</p>\n<p>El proyecto trabajará la formulación química mediante herramientas digitales y metodologías activas que favorezcan el aprendizaje autónomo, el trabajo cooperativo y el uso responsable de las tecnologías digitales.</p>\n<h2><br /></h2>\n<h2>Objetivos</h2>\n<ul>\n<li>Comprender la formulación química básica.</li>\n<li>Utilizar herramientas digitales educativas.</li>\n<li>Trabajar de forma cooperativa.</li>\n<li>Elaborar materiales digitales.</li>\n<li>Utilizar la tecnología de forma responsable y segura.<br /></li>\n</ul>\n<h2>Metodología<br /></h2>\n<p>La metodología será activa, participativa y competencial. El alumnado trabajará mediante explicaciones guiadas, actividades interactivas, trabajo cooperativo, recursos digitales y elaboración de productos propios.</p>\n<p>Se fomentará la autonomía, la creatividad, la colaboración entre iguales y la reflexión sobre el propio aprendizaje.</p>\n<p style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/imagen 2.png\" width=\"544\" height=\"353\" alt=\"Alumnado realizando actividades experimentales y colaborativas en el aula de Física y Química mediante metodologías activas y recursos digitales.\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozqu6zz-z5zp1wv62</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Producto final</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozqu6zz-z5zp1wv62</odePageId>
+      <odeBlockId>block-1778410324567-kcxez3dwo</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozqu6zz-z5zp1wv62</odePageId>
+          <odeBlockId>block-1778410324567-kcxez3dwo</odeBlockId>
+          <odeIdeviceId>idevice-1778410324565-z1jsyxzp6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1 style="text-align: center;">PRODUCTO FINAL</h1>
+<p>El producto final de esta Situación de Aprendizaje será un portfolio digital sobre formulación química.</p>
+<p>En este portfolio, el alumnado recogerá de forma organizada todos los materiales trabajados durante la unidad:</p>
+<ul>
+<li>Apuntes digitales.</li>
+<li>Ejercicios corregidos.</li>
+<li>Actividades interactivas.</li>
+<li>Evidencias de participación.</li>
+<li>Infografía digital sobre sales binarias.</li>
+</ul>
+<p>Además, el alumnado elaborará una infografía digital en Canva en la que explicará de forma visual las normas básicas de formulación de sales binarias, incluyendo ejemplos y errores frecuentes.</p>
+<p>Este producto final permitirá valorar tanto los aprendizajes científicos como el desarrollo de la competencia digital del alumnado.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778410324565-z1jsyxzp6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1 style=\"text-align: center;\">PRODUCTO FINAL</h1>\n<p>El producto final de esta Situación de Aprendizaje será un portfolio digital sobre formulación química.</p>\n<p>En este portfolio, el alumnado recogerá de forma organizada todos los materiales trabajados durante la unidad:</p>\n<ul>\n<li>Apuntes digitales.</li>\n<li>Ejercicios corregidos.</li>\n<li>Actividades interactivas.</li>\n<li>Evidencias de participación.</li>\n<li>Infografía digital sobre sales binarias.</li>\n</ul>\n<p>Además, el alumnado elaborará una infografía digital en Canva en la que explicará de forma visual las normas básicas de formulación de sales binarias, incluyendo ejemplos y errores frecuentes.</p>\n<p>Este producto final permitirá valorar tanto los aprendizajes científicos como el desarrollo de la competencia digital del alumnado.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozqu700-p5miuymjr</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Protección de datos y derechos digitales</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos y derechos digitales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos y derechos digitales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozqu700-p5miuymjr</odePageId>
+      <odeBlockId>block-1778410578077-fe7zqc9vc</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozqu700-p5miuymjr</odePageId>
+          <odeBlockId>block-1778410578077-fe7zqc9vc</odeBlockId>
+          <odeIdeviceId>idevice-1778410578073-bye30ukgb</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1 style="text-align: center;">PROTECCIÓN DE DATOS Y DERECHOS DIGITALES</h1>
+<p>Durante esta Situación de Aprendizaje el alumnado utilizará herramientas digitales de forma responsable, segura y respetuosa.</p>
+<p>Se trabajará:</p>
+<ul>
+<li>La protección de datos personales.</li>
+<li>El respeto en entornos digitales.</li>
+<li>El uso seguro de internet.</li>
+<li>El respeto de los derechos de autor.</li>
+<li>El uso adecuado de imágenes y recursos digitales.</li>
+</ul>
+<p>Además, se fomentará la reflexión sobre la importancia de proteger la identidad digital y actuar de manera responsable en los entornos virtuales.</p>
+<p style="text-align: center;"><img src="{{context_path}}/content/resources/Imagen 3.png" width="540" height="347" alt="Uso responsable, seguro y respetuoso de las tecnologías digitales en el entorno educativo." /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778410578073-bye30ukgb","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1 style=\"text-align: center;\">PROTECCIÓN DE DATOS Y DERECHOS DIGITALES</h1>\n<p>Durante esta Situación de Aprendizaje el alumnado utilizará herramientas digitales de forma responsable, segura y respetuosa.</p>\n<p>Se trabajará:</p>\n<ul>\n<li>La protección de datos personales.</li>\n<li>El respeto en entornos digitales.</li>\n<li>El uso seguro de internet.</li>\n<li>El respeto de los derechos de autor.</li>\n<li>El uso adecuado de imágenes y recursos digitales.</li>\n</ul>\n<p>Además, se fomentará la reflexión sobre la importancia de proteger la identidad digital y actuar de manera responsable en los entornos virtuales.</p>\n<p style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/Imagen 3.png\" width=\"540\" height=\"347\" alt=\"Uso responsable, seguro y respetuoso de las tecnologías digitales en el entorno educativo.\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozqu701-cj7x6nfgg</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Recursos digitales</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos digitales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos digitales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozqu701-cj7x6nfgg</odePageId>
+      <odeBlockId>block-1778411110471-g9uex2625</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozqu701-cj7x6nfgg</odePageId>
+          <odeBlockId>block-1778411110471-g9uex2625</odeBlockId>
+          <odeIdeviceId>idevice-1778411110468-1p0uq4znu</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1 style="text-align: center;">RECURSOS DIGITALES</h1>
+<p>Durante esta Situación de Aprendizaje utilizaremos diferentes herramientas digitales para favorecer el aprendizaje activo, colaborativo y motivador.</p>
+<h2>🔵 Padlet<br /></h2>
+<p>El Padlet se utilizará como mural colaborativo donde el alumnado podrá consultar y compartir recursos relacionados con la formulación química.</p>
+<p><a href="exe-package:elp" title="" download="exe-package:elp-name">https://padlet.com/isabelst/recursos-para-aprender-formulacion-quimica-2-eso-9vtbsvkod7cvmb5t</a></p>
+<p></p>
+<h2>🟣 Symbaloo</h2>
+<p>Symbaloo se utilizará como recopilación visual de recursos digitales organizados. Permitirá al alumnado acceder fácilmente a vídeos, páginas web, actividades interactivas y materiales de apoyo.</p>
+<p><a href="exe-package:elp" title="" download="exe-package:elp-name">https://www.symbaloo.com/shared/AAAAAQzMyVIAA41-5EZ6dw==</a></p>
+<p></p>
+<h2>🟢 Kahoot<br /></h2>
+<p>Herramienta gamificada para realizar repasos y cuestionarios interactivos sobre formulación química.</p>
+<p></p>
+<h2>🟡 Canva</h2>
+<p>Herramienta utilizada para diseñar infografías digitales sobre sales binarias.</p>
+<p></p>
+<h2>🔵 Teams y OneNote </h2>
+<p>Plataformas utilizadas para compartir materiales, organizar tareas y elaborar el portfolio digital.</p>
+<p></p>
+<h2>🧩 Wordwall y Liveworksheets<br /></h2>
+<p>Herramientas utilizadas para realizar actividades interactivas y autocorregibles.</p>
+<p style="text-align: center;"><img src="{{context_path}}/content/resources/Imagen 4.png" width="546" height="360" alt="Herramientas digitales utilizadas para favorecer el aprendizaje activo, colaborativo y motivador." /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778411110468-1p0uq4znu","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1 style=\"text-align: center;\">RECURSOS DIGITALES</h1>\n<p>Durante esta Situación de Aprendizaje utilizaremos diferentes herramientas digitales para favorecer el aprendizaje activo, colaborativo y motivador.</p>\n<h2>🔵 Padlet<br /></h2>\n<p>El Padlet se utilizará como mural colaborativo donde el alumnado podrá consultar y compartir recursos relacionados con la formulación química.</p>\n<p><a href=\"exe-package:elp\" title=\"\" download=\"exe-package:elp-name\">https://padlet.com/isabelst/recursos-para-aprender-formulacion-quimica-2-eso-9vtbsvkod7cvmb5t</a></p>\n<p></p>\n<h2>🟣 Symbaloo</h2>\n<p>Symbaloo se utilizará como recopilación visual de recursos digitales organizados. Permitirá al alumnado acceder fácilmente a vídeos, páginas web, actividades interactivas y materiales de apoyo.</p>\n<p><a href=\"exe-package:elp\" title=\"\" download=\"exe-package:elp-name\">https://www.symbaloo.com/shared/AAAAAQzMyVIAA41-5EZ6dw==</a></p>\n<p></p>\n<h2>🟢 Kahoot<br /></h2>\n<p>Herramienta gamificada para realizar repasos y cuestionarios interactivos sobre formulación química.</p>\n<p></p>\n<h2>🟡 Canva</h2>\n<p>Herramienta utilizada para diseñar infografías digitales sobre sales binarias.</p>\n<p></p>\n<h2>🔵 Teams y OneNote </h2>\n<p>Plataformas utilizadas para compartir materiales, organizar tareas y elaborar el portfolio digital.</p>\n<p></p>\n<h2>🧩 Wordwall y Liveworksheets<br /></h2>\n<p>Herramientas utilizadas para realizar actividades interactivas y autocorregibles.</p>\n<p style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/Imagen 4.png\" width=\"546\" height=\"360\" alt=\"Herramientas digitales utilizadas para favorecer el aprendizaje activo, colaborativo y motivador.\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozqu702-pfl2r1csp</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Línea temporal</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozqu702-pfl2r1csp</odePageId>
+      <odeBlockId>block-1778411758780-cv4vtyf62</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozqu702-pfl2r1csp</odePageId>
+          <odeBlockId>block-1778411758780-cv4vtyf62</odeBlockId>
+          <odeIdeviceId>idevice-1778411758777-der9je77h</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1 style="text-align: center;">LÍNEA TEMPORAL DE LA SDA</h1>
+<p>La Situación de Aprendizaje se organizará en diferentes sesiones para facilitar una progresión clara de los contenidos y favorecer el aprendizaje activo y digital del alumnado.</p>
+<h2></h2>
+<h2>Sesión 1 — Introducción a la formulación química. </h2>
+<ul>
+<li>Explicación inicial sobre iones y valencias.</li>
+<li>Visualización de vídeos educativos.</li>
+<li>Primeros apuntes digitales.</li>
+</ul>
+<p>Herramientas:<br />Teams, YouTube y OneNote.</p>
+<p>Agrupamiento:<br />Gran grupo e individual.</p>
+<h2></h2>
+<h2>Sesión 2 — Iones y valencias. </h2>
+<ul>
+<li>Elaboración de esquemas digitales.</li>
+<li>Organización de apuntes.</li>
+<li>Actividades guiadas.</li>
+</ul>
+<p data-start="1234" data-end="1264">Herramientas:<br />OneNote y Teams.</p>
+<p data-start="1266" data-end="1291">Agrupamiento:<br />Individual.</p>
+<p></p>
+<h2>Sesión 3 — Formulación de hidruros.<br /></h2>
+<ul>
+<li>Actividades interactivas.</li>
+<li>Corrección cooperativa.</li>
+<li>Autoevaluación.<br /></li>
+</ul>
+<p>Herramientas:<br />Liveworksheets y Wordwall.</p>
+<p>Agrupamiento:<br />Individual y parejas.</p>
+<p></p>
+<h2>Sesión 4 — Formulación de óxidos.<br /></h2>
+<ul>
+<li>Actividad colaborativa.</li>
+<li>Resolución de ejercicios.</li>
+<li>Creación de mural digital.<br /></li>
+</ul>
+<p>Herramientas:<br />Padlet y Teams.</p>
+<p>Agrupamiento:<br />Pequeños grupos.</p>
+<p></p>
+<h2>Sesión 5 — Sales binarias<br /></h2>
+<ul>
+<li>Diseño de infografía digital.</li>
+<li>Organización visual de contenidos.</li>
+</ul>
+<p>Herramientas:<br />Canva.</p>
+<p>Agrupamiento:<br />Parejas.</p>
+<p></p>
+<h2>Sesión 6 — Repaso gamificado.<br /></h2>
+<ul>
+<li>Kahoot de formulación química.</li>
+<li>Repaso general de contenidos.</li>
+</ul>
+<p>Herramientas:<br />Kahoot.</p>
+<p>Agrupamiento:<br />Gran grupo.</p>
+<p></p>
+<h2>Sesión 7 — Portfolio digital<br /></h2>
+<ul>
+<li>Organización de materiales.</li>
+<li>Entrega del portfolio final.</li>
+</ul>
+<p>Herramientas:<br />OneNote, Teams y PDF.</p>
+<p>Agrupamiento:<br />Individual.</p>
+<p style="text-align: center;"><img src="{{context_path}}/content/resources/Imagen 5.png" width="463" height="351" alt="Organización temporal de las actividades y tareas de la Situación de Aprendizaje." /></p>
+<p><a href="{{context_path}}/content/resources/LÍNEA TEMPORAL — SdA FORMULACIÓN QUÍMICA 2.º ESO.pdf" title="LÍNEA TEMPORAL — SdA FORMULACIÓN QUÍMICA 2.º ESO.pdf" target="_blank" rel="noopener">Ver línea temporal completa</a></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778411758777-der9je77h","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1 style=\"text-align: center;\">LÍNEA TEMPORAL DE LA SDA</h1>\n<p>La Situación de Aprendizaje se organizará en diferentes sesiones para facilitar una progresión clara de los contenidos y favorecer el aprendizaje activo y digital del alumnado.</p>\n<h2></h2>\n<h2>Sesión 1 — Introducción a la formulación química. </h2>\n<ul>\n<li>Explicación inicial sobre iones y valencias.</li>\n<li>Visualización de vídeos educativos.</li>\n<li>Primeros apuntes digitales.</li>\n</ul>\n<p>Herramientas:<br />Teams, YouTube y OneNote.</p>\n<p>Agrupamiento:<br />Gran grupo e individual.</p>\n<h2></h2>\n<h2>Sesión 2 — Iones y valencias. </h2>\n<ul>\n<li>Elaboración de esquemas digitales.</li>\n<li>Organización de apuntes.</li>\n<li>Actividades guiadas.</li>\n</ul>\n<p data-start=\"1234\" data-end=\"1264\">Herramientas:<br />OneNote y Teams.</p>\n<p data-start=\"1266\" data-end=\"1291\">Agrupamiento:<br />Individual.</p>\n<p></p>\n<h2>Sesión 3 — Formulación de hidruros.<br /></h2>\n<ul>\n<li>Actividades interactivas.</li>\n<li>Corrección cooperativa.</li>\n<li>Autoevaluación.<br /></li>\n</ul>\n<p>Herramientas:<br />Liveworksheets y Wordwall.</p>\n<p>Agrupamiento:<br />Individual y parejas.</p>\n<p></p>\n<h2>Sesión 4 — Formulación de óxidos.<br /></h2>\n<ul>\n<li>Actividad colaborativa.</li>\n<li>Resolución de ejercicios.</li>\n<li>Creación de mural digital.<br /></li>\n</ul>\n<p>Herramientas:<br />Padlet y Teams.</p>\n<p>Agrupamiento:<br />Pequeños grupos.</p>\n<p></p>\n<h2>Sesión 5 — Sales binarias<br /></h2>\n<ul>\n<li>Diseño de infografía digital.</li>\n<li>Organización visual de contenidos.</li>\n</ul>\n<p>Herramientas:<br />Canva.</p>\n<p>Agrupamiento:<br />Parejas.</p>\n<p></p>\n<h2>Sesión 6 — Repaso gamificado.<br /></h2>\n<ul>\n<li>Kahoot de formulación química.</li>\n<li>Repaso general de contenidos.</li>\n</ul>\n<p>Herramientas:<br />Kahoot.</p>\n<p>Agrupamiento:<br />Gran grupo.</p>\n<p></p>\n<h2>Sesión 7 — Portfolio digital<br /></h2>\n<ul>\n<li>Organización de materiales.</li>\n<li>Entrega del portfolio final.</li>\n</ul>\n<p>Herramientas:<br />OneNote, Teams y PDF.</p>\n<p>Agrupamiento:<br />Individual.</p>\n<p style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/Imagen 5.png\" width=\"463\" height=\"351\" alt=\"Organización temporal de las actividades y tareas de la Situación de Aprendizaje.\" /></p>\n<p><a href=\"{{context_path}}/content/resources/LÍNEA TEMPORAL — SdA FORMULACIÓN QUÍMICA 2.º ESO.pdf\" title=\"LÍNEA TEMPORAL — SdA FORMULACIÓN QUÍMICA 2.º ESO.pdf\" target=\"_blank\" rel=\"noopener\">Ver línea temporal completa</a></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozqu703-g2mjeoqq4</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Actividades y criterios de evaluación</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades y criterios de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades y criterios de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozqu703-g2mjeoqq4</odePageId>
+      <odeBlockId>block-1778412621990-9p12460w7</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozqu703-g2mjeoqq4</odePageId>
+          <odeBlockId>block-1778412621990-9p12460w7</odeBlockId>
+          <odeIdeviceId>idevice-1778412621981-mz0rak59x</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1 style="text-align: center;">ACTIVIDADES Y CRITERIOS DE EVALUACIÓN</h1>
+<p>En la siguiente tabla se relacionan las actividades desarrolladas durante la Situación de Aprendizaje con los criterios de evaluación y las herramientas digitales utilizadas.</p>
+<table border="1" style="width: 100%; height: 264px; background-color: #F8CAC6;">
+<tbody>
+<tr style="height: 33px;">
+<td style="width: 33.2244%; height: 33px; text-align: center; background-color: #e03e2d;">
+<h4>Actividad</h4>
+</td>
+<td style="width: 33.2244%; height: 33px; text-align: center; background-color: #e03e2d;">
+<h4>Criterio de evaluación</h4>
+</td>
+<td style="width: 33.2296%; height: 33px; text-align: center; background-color: #e03e2d;">
+<h4>Herramienta digital</h4>
+</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 33.2244%; height: 33px;"><span>Vídeos introductorios sobre formulación química.</span></td>
+<td style="width: 33.2244%; height: 33px;"><span>4.1 Comprender conceptos científicos básicos.</span></td>
+<td style="width: 33.2296%; height: 33px;"><span>YouTube y Teams.</span></td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 33.2244%; height: 33px;"><span>Apuntes digitales sobre iones y valencias.</span></td>
+<td style="width: 33.2244%; height: 33px;"><span>4.2 Organizar y comunicar información científica.</span></td>
+<td style="width: 33.2296%; height: 33px;"><span>OneNote.</span></td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 33.2244%; height: 33px;"><span>Actividades interactivas de hidruros.</span></td>
+<td style="width: 33.2244%; height: 33px;"><span>4.1 Aplicar correctamente normas de formulación química.</span></td>
+<td style="width: 33.2296%; height: 33px;"><span>Wordwall y Liveworksheets.</span></td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 33.2244%; height: 33px;"><span>Mural colaborativo sobre óxidos.</span></td>
+<td style="width: 33.2244%; height: 33px;"><span>2.2 Participar en actividades cooperativas digitales.</span></td>
+<td style="width: 33.2296%; height: 33px;"><span>Padlet.</span></td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 33.2244%; height: 33px;"><span>Infografía digital sobre sales binarias.</span></td>
+<td style="width: 33.2244%; height: 33px;"><span>2.2 Comunicar contenidos científicos mediante recursos digitales.</span></td>
+<td style="width: 33.2296%; height: 33px;"><span>Canva.</span></td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 33.2244%; height: 33px;"><span>Kahoot de repaso.</span></td>
+<td style="width: 33.2244%; height: 33px;"><span>4.1 Identificar y nombrar correctamente compuestos químicos.</span></td>
+<td style="width: 33.2296%; height: 33px;"><span>Kahoot.</span></td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 33.2244%; height: 33px;"><span>Portfolio digital final.</span></td>
+<td style="width: 33.2244%; height: 33px;"><span>4.2 Recoger y presentar evidencias del aprendizaje.</span></td>
+<td style="width: 33.2296%; height: 33px;"><span>Teams y OneNote.</span></td>
+</tr>
+</tbody>
+</table>
+<p><br /></p>
+<p><img src="{{context_path}}/content/resources/Imagen 6.png" width="415" height="268" alt="Relación entre las actividades desarrolladas, los criterios de evaluación y las herramientas digitales utilizadas." style="display: block; margin-left: auto; margin-right: auto;" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778412621981-mz0rak59x","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1 style=\"text-align: center;\">ACTIVIDADES Y CRITERIOS DE EVALUACIÓN</h1>\n<p>En la siguiente tabla se relacionan las actividades desarrolladas durante la Situación de Aprendizaje con los criterios de evaluación y las herramientas digitales utilizadas.</p>\n<table border=\"1\" style=\"width: 100%; height: 264px; background-color: #F8CAC6;\">\n<tbody>\n<tr style=\"height: 33px;\">\n<td style=\"width: 33.2244%; height: 33px; text-align: center; background-color: #e03e2d;\">\n<h4>Actividad</h4>\n</td>\n<td style=\"width: 33.2244%; height: 33px; text-align: center; background-color: #e03e2d;\">\n<h4>Criterio de evaluación</h4>\n</td>\n<td style=\"width: 33.2296%; height: 33px; text-align: center; background-color: #e03e2d;\">\n<h4>Herramienta digital</h4>\n</td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 33.2244%; height: 33px;\"><span>Vídeos introductorios sobre formulación química.</span></td>\n<td style=\"width: 33.2244%; height: 33px;\"><span>4.1 Comprender conceptos científicos básicos.</span></td>\n<td style=\"width: 33.2296%; height: 33px;\"><span>YouTube y Teams.</span></td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 33.2244%; height: 33px;\"><span>Apuntes digitales sobre iones y valencias.</span></td>\n<td style=\"width: 33.2244%; height: 33px;\"><span>4.2 Organizar y comunicar información científica.</span></td>\n<td style=\"width: 33.2296%; height: 33px;\"><span>OneNote.</span></td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 33.2244%; height: 33px;\"><span>Actividades interactivas de hidruros.</span></td>\n<td style=\"width: 33.2244%; height: 33px;\"><span>4.1 Aplicar correctamente normas de formulación química.</span></td>\n<td style=\"width: 33.2296%; height: 33px;\"><span>Wordwall y Liveworksheets.</span></td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 33.2244%; height: 33px;\"><span>Mural colaborativo sobre óxidos.</span></td>\n<td style=\"width: 33.2244%; height: 33px;\"><span>2.2 Participar en actividades cooperativas digitales.</span></td>\n<td style=\"width: 33.2296%; height: 33px;\"><span>Padlet.</span></td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 33.2244%; height: 33px;\"><span>Infografía digital sobre sales binarias.</span></td>\n<td style=\"width: 33.2244%; height: 33px;\"><span>2.2 Comunicar contenidos científicos mediante recursos digitales.</span></td>\n<td style=\"width: 33.2296%; height: 33px;\"><span>Canva.</span></td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 33.2244%; height: 33px;\"><span>Kahoot de repaso.</span></td>\n<td style=\"width: 33.2244%; height: 33px;\"><span>4.1 Identificar y nombrar correctamente compuestos químicos.</span></td>\n<td style=\"width: 33.2296%; height: 33px;\"><span>Kahoot.</span></td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 33.2244%; height: 33px;\"><span>Portfolio digital final.</span></td>\n<td style=\"width: 33.2244%; height: 33px;\"><span>4.2 Recoger y presentar evidencias del aprendizaje.</span></td>\n<td style=\"width: 33.2296%; height: 33px;\"><span>Teams y OneNote.</span></td>\n</tr>\n</tbody>\n</table>\n<p><br /></p>\n<p><img src=\"{{context_path}}/content/resources/Imagen 6.png\" width=\"415\" height=\"268\" alt=\"Relación entre las actividades desarrolladas, los criterios de evaluación y las herramientas digitales utilizadas.\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozqu704-o68dff7gt</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Instrumentos de evaluación</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozqu704-o68dff7gt</odePageId>
+      <odeBlockId>block-1778413233507-i005bvbsg</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozqu704-o68dff7gt</odePageId>
+          <odeBlockId>block-1778413233507-i005bvbsg</odeBlockId>
+          <odeIdeviceId>idevice-1778413233500-8wqdcjf61</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1 style="text-align: center;">INSTRUMENTOS DE EVALUACIÓN</h1>
+<p>Para evaluar esta Situación de Aprendizaje se utilizarán diferentes instrumentos que permitirán recoger información variada sobre el proceso de aprendizaje del alumnado.</p>
+<p>La evaluación será continua, formativa y competencial, favoreciendo la reflexión, la mejora y el uso responsable de herramientas digitales.</p>
+<h2>Rúbrica de evaluación</h2>
+<p>La rúbrica se utilizará para evaluar el portfolio digital, la infografía final, la organización de los apuntes, la corrección de actividades y el uso de herramientas digitales.</p>
+<table border="1" style="width: 100%; height: 350px;">
+<tbody>
+<tr style="height: 65px;">
+<td style="width: 21.4294%; background-color: #eccafa; height: 65px;">
+<h4><span>Aspecto</span></h4>
+</td>
+<td style="width: 21.6243%; background-color: #eccafa; height: 65px;">
+<h4><span>Excelente</span></h4>
+</td>
+<td style="width: 21.2346%; background-color: #eccafa; height: 65px;">
+<h5><span>Adecuado</span></h5>
+</td>
+<td style="width: 17.3384%; background-color: #eccafa; height: 65px;">
+<h5><span>En proceso</span></h5>
+</td>
+<td style="width: 18.5072%; background-color: #eccafa; height: 65px;">
+<h5><span>Necesita mejorar</span></h5>
+</td>
+</tr>
+<tr style="height: 81px;">
+<td style="width: 21.4294%; height: 81px;"><span>Formulación química.</span></td>
+<td style="width: 21.6243%; height: 81px;"><span>Todos los ejercicios correctos.</span></td>
+<td style="width: 21.2346%; height: 81px;"><span>Algunos errores leves.</span></td>
+<td style="width: 17.3384%; height: 81px;"><span>Varios errores.</span></td>
+<td style="width: 18.5072%; height: 81px;"><span>Muchas dificultades.</span></td>
+</tr>
+<tr style="height: 57px;">
+<td style="width: 21.4294%; height: 57px;"><span>Organización digital.</span></td>
+<td style="width: 21.6243%; height: 57px;"><span>Muy organizada.</span></td>
+<td style="width: 21.2346%; height: 57px;"><span>Organizada.</span></td>
+<td style="width: 17.3384%; height: 57px;"><span>Mejorable.</span></td>
+<td style="width: 18.5072%; height: 57px;"><span>Desordenada.</span></td>
+</tr>
+<tr style="height: 81px;">
+<td style="width: 21.4294%; height: 81px;"><span>Uso de herramientas digitales.</span></td>
+<td style="width: 21.6243%; height: 81px;"><span>Uso autónomo y correcto.</span></td>
+<td style="width: 21.2346%; height: 81px;"><span>Uso adecuado.</span></td>
+<td style="width: 17.3384%; height: 81px;"><span>Necesita ayuda.</span></td>
+<td style="width: 18.5072%; height: 81px;"><span>Muchas dificultades.</span></td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 21.4294%; height: 33px;"><span>Trabajo cooperativo.</span></td>
+<td style="width: 21.6243%; height: 33px;"><span>Participa activamente.</span></td>
+<td style="width: 21.2346%; height: 33px;"><span>Participa adecuadamente.</span></td>
+<td style="width: 17.3384%; height: 33px;"><span>Participa poco.</span></td>
+<td style="width: 18.5072%; height: 33px;"><span>Apenas participa.</span></td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 21.4294%; height: 33px;"><span>Presentación.</span></td>
+<td style="width: 21.6243%; height: 33px;"><span>Clara y visual.</span></td>
+<td style="width: 21.2346%; height: 33px;"><span>Clara.</span></td>
+<td style="width: 17.3384%; height: 33px;"><span>Mejorable.</span></td>
+<td style="width: 18.5072%; height: 33px;"><span>Poco clara.</span></td>
+</tr>
+</tbody>
+</table>
+<h1 data-start="2091" data-end="2115"><br /></h1>
+<h2 data-start="2091" data-end="2115">Diana de evaluación</h2>
+<p>La diana de evaluación permitirá que el alumnado reflexione sobre su propio aprendizaje y valore su evolución durante la Situación de Aprendizaje.</p>
+<p>Se tendrán en cuenta aspectos como:</p>
+<ul>
+<li>Comprensión de la formulación química,<br />participación.</li>
+<li>Trabajo cooperativo.</li>
+<li>Organización de apuntes.</li>
+<li>Uso de herramientas digitales.</li>
+</ul>
+<p style="text-align: center;"><img src="{{context_path}}/content/resources/IMAGEN 7.png" width="637" height="383" alt="Herramienta digital utilizada para realizar evaluaciones gamificadas y motivadoras." /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778413233500-8wqdcjf61","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1 style=\"text-align: center;\">INSTRUMENTOS DE EVALUACIÓN</h1>\n<p>Para evaluar esta Situación de Aprendizaje se utilizarán diferentes instrumentos que permitirán recoger información variada sobre el proceso de aprendizaje del alumnado.</p>\n<p>La evaluación será continua, formativa y competencial, favoreciendo la reflexión, la mejora y el uso responsable de herramientas digitales.</p>\n<h2>Rúbrica de evaluación</h2>\n<p>La rúbrica se utilizará para evaluar el portfolio digital, la infografía final, la organización de los apuntes, la corrección de actividades y el uso de herramientas digitales.</p>\n<table border=\"1\" style=\"width: 100%; height: 350px;\">\n<tbody>\n<tr style=\"height: 65px;\">\n<td style=\"width: 21.4294%; background-color: #eccafa; height: 65px;\">\n<h4><span>Aspecto</span></h4>\n</td>\n<td style=\"width: 21.6243%; background-color: #eccafa; height: 65px;\">\n<h4><span>Excelente</span></h4>\n</td>\n<td style=\"width: 21.2346%; background-color: #eccafa; height: 65px;\">\n<h5><span>Adecuado</span></h5>\n</td>\n<td style=\"width: 17.3384%; background-color: #eccafa; height: 65px;\">\n<h5><span>En proceso</span></h5>\n</td>\n<td style=\"width: 18.5072%; background-color: #eccafa; height: 65px;\">\n<h5><span>Necesita mejorar</span></h5>\n</td>\n</tr>\n<tr style=\"height: 81px;\">\n<td style=\"width: 21.4294%; height: 81px;\"><span>Formulación química.</span></td>\n<td style=\"width: 21.6243%; height: 81px;\"><span>Todos los ejercicios correctos.</span></td>\n<td style=\"width: 21.2346%; height: 81px;\"><span>Algunos errores leves.</span></td>\n<td style=\"width: 17.3384%; height: 81px;\"><span>Varios errores.</span></td>\n<td style=\"width: 18.5072%; height: 81px;\"><span>Muchas dificultades.</span></td>\n</tr>\n<tr style=\"height: 57px;\">\n<td style=\"width: 21.4294%; height: 57px;\"><span>Organización digital.</span></td>\n<td style=\"width: 21.6243%; height: 57px;\"><span>Muy organizada.</span></td>\n<td style=\"width: 21.2346%; height: 57px;\"><span>Organizada.</span></td>\n<td style=\"width: 17.3384%; height: 57px;\"><span>Mejorable.</span></td>\n<td style=\"width: 18.5072%; height: 57px;\"><span>Desordenada.</span></td>\n</tr>\n<tr style=\"height: 81px;\">\n<td style=\"width: 21.4294%; height: 81px;\"><span>Uso de herramientas digitales.</span></td>\n<td style=\"width: 21.6243%; height: 81px;\"><span>Uso autónomo y correcto.</span></td>\n<td style=\"width: 21.2346%; height: 81px;\"><span>Uso adecuado.</span></td>\n<td style=\"width: 17.3384%; height: 81px;\"><span>Necesita ayuda.</span></td>\n<td style=\"width: 18.5072%; height: 81px;\"><span>Muchas dificultades.</span></td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 21.4294%; height: 33px;\"><span>Trabajo cooperativo.</span></td>\n<td style=\"width: 21.6243%; height: 33px;\"><span>Participa activamente.</span></td>\n<td style=\"width: 21.2346%; height: 33px;\"><span>Participa adecuadamente.</span></td>\n<td style=\"width: 17.3384%; height: 33px;\"><span>Participa poco.</span></td>\n<td style=\"width: 18.5072%; height: 33px;\"><span>Apenas participa.</span></td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 21.4294%; height: 33px;\"><span>Presentación.</span></td>\n<td style=\"width: 21.6243%; height: 33px;\"><span>Clara y visual.</span></td>\n<td style=\"width: 21.2346%; height: 33px;\"><span>Clara.</span></td>\n<td style=\"width: 17.3384%; height: 33px;\"><span>Mejorable.</span></td>\n<td style=\"width: 18.5072%; height: 33px;\"><span>Poco clara.</span></td>\n</tr>\n</tbody>\n</table>\n<h1 data-start=\"2091\" data-end=\"2115\"><br /></h1>\n<h2 data-start=\"2091\" data-end=\"2115\">Diana de evaluación</h2>\n<p>La diana de evaluación permitirá que el alumnado reflexione sobre su propio aprendizaje y valore su evolución durante la Situación de Aprendizaje.</p>\n<p>Se tendrán en cuenta aspectos como:</p>\n<ul>\n<li>Comprensión de la formulación química,<br />participación.</li>\n<li>Trabajo cooperativo.</li>\n<li>Organización de apuntes.</li>\n<li>Uso de herramientas digitales.</li>\n</ul>\n<p style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/IMAGEN 7.png\" width=\"637\" height=\"383\" alt=\"Herramienta digital utilizada para realizar evaluaciones gamificadas y motivadoras.\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozqu706-exej6aznd</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozqu706-exej6aznd</odePageId>
+      <odeBlockId>block-1778414143270-q1teolftp</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozqu706-exej6aznd</odePageId>
+          <odeBlockId>block-1778414143270-q1teolftp</odeBlockId>
+          <odeIdeviceId>idevice-1778414143265-1g3ha47uf</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1 style="text-align: center;">GUÍA DIDÁCTICA</h1>
+<h3></h3>
+<h3>Datos generales<br /></h3>
+<p><strong>Título:</strong> Formulación Química — 2.º ESO<br /><strong>Materia:</strong> Física y Química<br /><strong>Nivel: </strong>2.º ESO<br /><strong>Temporalización:</strong> 7 sesiones<br /><strong>Producto final:</strong> Portfolio digital e infografía sobre sales binarias.</p>
+<h2 data-start="792" data-end="805"></h2>
+<h2 data-start="792" data-end="805">Descripción</h2>
+<p data-start="807" data-end="996">Esta Situación de Aprendizaje tiene como finalidad que el alumnado aprenda a formular y nombrar compuestos químicos sencillos mediante actividades digitales, colaborativas y competenciales.</p>
+<p data-start="998" data-end="1206">El alumnado trabajará con diferentes herramientas digitales para buscar información, organizar contenidos, participar en actividades interactivas, crear productos digitales y reflexionar sobre su aprendizaje.</p>
+<h2 data-start="1213" data-end="1226"></h2>
+<h2 data-start="1213" data-end="1226">Metodología</h2>
+<p>La metodología será activa, participativa y centrada en el alumnado. Se combinarán explicaciones guiadas, actividades individuales, trabajo cooperativo, recursos digitales, gamificación y elaboración de productos finales.</p>
+<p></p>
+<h2>Atención a la diversidad y DUA<br /></h2>
+<p>La propuesta se adapta a la diversidad del alumnado mediante:</p>
+<ul>
+<li>Recursos visuales.</li>
+<li>Vídeos explicativos.</li>
+<li>Actividades interactivas.</li>
+<li>Trabajo cooperativo.</li>
+<li>Materiales digitales y en papel.</li>
+<li>Apoyo entre iguales.</li>
+<li>Ritmo flexible de trabajo.</li>
+</ul>
+<p></p>
+<h2>Herramientas digitales </h2>
+<ul>
+<li>Teams</li>
+<li>OneNote</li>
+<li>Padlet</li>
+<li>Symbaloo</li>
+<li>Canva</li>
+<li>Kahoot</li>
+<li>Wordwall</li>
+<li>Liveworksheets</li>
+</ul>
+<h2 data-start="998" data-end="1206"></h2>
+<h2>Relación entre tareas y criterios<br /> </h2>
+<table border="1" style="width: 100%;">
+<tbody>
+<tr>
+<td style="width: 49.8311%; background-color: #c2e0f4;">
+<h4><span>Tarea</span></h4>
+</td>
+<td style="width: 49.8311%; background-color: #c2e0f4;">
+<h4><span>Criterio</span></h4>
+</td>
+</tr>
+<tr>
+<td style="width: 49.8311%;"><span>Vídeos introductorios.</span></td>
+<td style="width: 49.8311%;">4.1</td>
+</tr>
+<tr>
+<td style="width: 49.8311%;"><span>Apuntes digitales.</span></td>
+<td style="width: 49.8311%;">4.2</td>
+</tr>
+<tr>
+<td style="width: 49.8311%;"><span>Hidruros.</span></td>
+<td style="width: 49.8311%;">4.1</td>
+</tr>
+<tr>
+<td style="width: 49.8311%;"><span>Padlet colaborativo.</span></td>
+<td style="width: 49.8311%;">2.2</td>
+</tr>
+<tr>
+<td style="width: 49.8311%;"><span>Infografía digital.</span></td>
+<td style="width: 49.8311%;">2.2</td>
+</tr>
+<tr>
+<td style="width: 49.8311%;"><span>Kahoot.</span></td>
+<td style="width: 49.8311%;">4.1</td>
+</tr>
+<tr>
+<td style="width: 49.8311%;"><span>Portfolio digital</span></td>
+<td style="width: 49.8311%;">4.2</td>
+</tr>
+</tbody>
+</table>
+<p></p>
+<h1 data-start="2114" data-end="2149">Observaciones para el profesorado</h1>
+<p data-start="2151" data-end="2346">Esta SdA puede adaptarse fácilmente a distintos ritmos de aprendizaje. En caso de problemas técnicos, las actividades podrán realizarse con materiales impresos o recursos descargados previamente.</p>
+<p data-start="2348" data-end="2465">La evaluación será continua, formativa y competencial, utilizando rúbricas, autoevaluación y cuestionarios digitales.</p>
+<p data-start="2348" data-end="2465" style="text-align: center;"><img src="{{context_path}}/content/resources/IMAGEN 8.png" width="387" height="216" alt="Herramientas digitales utilizadas para favorecer el aprendizaje activo, colaborativo y motivador." /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778414143265-1g3ha47uf","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1 style=\"text-align: center;\">GUÍA DIDÁCTICA</h1>\n<h3></h3>\n<h3>Datos generales<br /></h3>\n<p><strong>Título:</strong> Formulación Química — 2.º ESO<br /><strong>Materia:</strong> Física y Química<br /><strong>Nivel: </strong>2.º ESO<br /><strong>Temporalización:</strong> 7 sesiones<br /><strong>Producto final:</strong> Portfolio digital e infografía sobre sales binarias.</p>\n<h2 data-start=\"792\" data-end=\"805\"></h2>\n<h2 data-start=\"792\" data-end=\"805\">Descripción</h2>\n<p data-start=\"807\" data-end=\"996\">Esta Situación de Aprendizaje tiene como finalidad que el alumnado aprenda a formular y nombrar compuestos químicos sencillos mediante actividades digitales, colaborativas y competenciales.</p>\n<p data-start=\"998\" data-end=\"1206\">El alumnado trabajará con diferentes herramientas digitales para buscar información, organizar contenidos, participar en actividades interactivas, crear productos digitales y reflexionar sobre su aprendizaje.</p>\n<h2 data-start=\"1213\" data-end=\"1226\"></h2>\n<h2 data-start=\"1213\" data-end=\"1226\">Metodología</h2>\n<p>La metodología será activa, participativa y centrada en el alumnado. Se combinarán explicaciones guiadas, actividades individuales, trabajo cooperativo, recursos digitales, gamificación y elaboración de productos finales.</p>\n<p></p>\n<h2>Atención a la diversidad y DUA<br /></h2>\n<p>La propuesta se adapta a la diversidad del alumnado mediante:</p>\n<ul>\n<li>Recursos visuales.</li>\n<li>Vídeos explicativos.</li>\n<li>Actividades interactivas.</li>\n<li>Trabajo cooperativo.</li>\n<li>Materiales digitales y en papel.</li>\n<li>Apoyo entre iguales.</li>\n<li>Ritmo flexible de trabajo.</li>\n</ul>\n<p></p>\n<h2>Herramientas digitales </h2>\n<ul>\n<li>Teams</li>\n<li>OneNote</li>\n<li>Padlet</li>\n<li>Symbaloo</li>\n<li>Canva</li>\n<li>Kahoot</li>\n<li>Wordwall</li>\n<li>Liveworksheets</li>\n</ul>\n<h2 data-start=\"998\" data-end=\"1206\"></h2>\n<h2>Relación entre tareas y criterios<br /> </h2>\n<table border=\"1\" style=\"width: 100%;\">\n<tbody>\n<tr>\n<td style=\"width: 49.8311%; background-color: #c2e0f4;\">\n<h4><span>Tarea</span></h4>\n</td>\n<td style=\"width: 49.8311%; background-color: #c2e0f4;\">\n<h4><span>Criterio</span></h4>\n</td>\n</tr>\n<tr>\n<td style=\"width: 49.8311%;\"><span>Vídeos introductorios.</span></td>\n<td style=\"width: 49.8311%;\">4.1</td>\n</tr>\n<tr>\n<td style=\"width: 49.8311%;\"><span>Apuntes digitales.</span></td>\n<td style=\"width: 49.8311%;\">4.2</td>\n</tr>\n<tr>\n<td style=\"width: 49.8311%;\"><span>Hidruros.</span></td>\n<td style=\"width: 49.8311%;\">4.1</td>\n</tr>\n<tr>\n<td style=\"width: 49.8311%;\"><span>Padlet colaborativo.</span></td>\n<td style=\"width: 49.8311%;\">2.2</td>\n</tr>\n<tr>\n<td style=\"width: 49.8311%;\"><span>Infografía digital.</span></td>\n<td style=\"width: 49.8311%;\">2.2</td>\n</tr>\n<tr>\n<td style=\"width: 49.8311%;\"><span>Kahoot.</span></td>\n<td style=\"width: 49.8311%;\">4.1</td>\n</tr>\n<tr>\n<td style=\"width: 49.8311%;\"><span>Portfolio digital</span></td>\n<td style=\"width: 49.8311%;\">4.2</td>\n</tr>\n</tbody>\n</table>\n<p></p>\n<h1 data-start=\"2114\" data-end=\"2149\">Observaciones para el profesorado</h1>\n<p data-start=\"2151\" data-end=\"2346\">Esta SdA puede adaptarse fácilmente a distintos ritmos de aprendizaje. En caso de problemas técnicos, las actividades podrán realizarse con materiales impresos o recursos descargados previamente.</p>\n<p data-start=\"2348\" data-end=\"2465\">La evaluación será continua, formativa y competencial, utilizando rúbricas, autoevaluación y cuestionarios digitales.</p>\n<p data-start=\"2348\" data-end=\"2465\" style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/IMAGEN 8.png\" width=\"387\" height=\"216\" alt=\"Herramientas digitales utilizadas para favorecer el aprendizaje activo, colaborativo y motivador.\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozqu706-kz7i2udu4</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozqu706-kz7i2udu4</odePageId>
+      <odeBlockId>block-1778414943247-0xmasd0vm</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozqu706-kz7i2udu4</odePageId>
+          <odeBlockId>block-1778414943247-0xmasd0vm</odeBlockId>
+          <odeIdeviceId>idevice-1778414943243-fgokno8fo</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1 style="text-align: center;">CRÉDITOS</h1>
+<h2 data-start="557" data-end="566">Autoría</h2>
+<p data-start="568" data-end="654"><strong data-start="568" data-end="579">Autora:</strong><span> </span>Isabel Segado Ternero<br data-start="601" data-end="604" /><strong data-start="604" data-end="616">Materia:</strong><span> </span>Física y Química<br data-start="633" data-end="636" /><strong data-start="636" data-end="646">Nivel:</strong><span> </span>2.º ESO</p>
+<p data-start="568" data-end="654"><br /></p>
+<h2 data-start="661" data-end="686">Descripción del recurso</h2>
+<p data-start="688" data-end="906">Este recurso es una Situación de Aprendizaje sobre formulación química dirigida al alumnado de 2.º ESO. Incluye actividades digitales, recursos interactivos, línea temporal, instrumentos de evaluación y guía didáctica.</p>
+<p data-start="688" data-end="906"><br /></p>
+<h2 data-start="913" data-end="930">Licencia de uso</h2>
+<p data-start="932" data-end="1091">Este recurso se publica bajo licencia Creative Commons BY-NC-SA, permitiendo compartir y adaptar el material con reconocimiento de autoría y sin uso comercial.</p>
+<p data-start="932" data-end="1091"><br /></p>
+<h2 data-start="1098" data-end="1119">Recursos utilizados</h2>
+<ul data-start="1121" data-end="1219">
+<li data-start="1121" data-end="1136">
+<p data-start="1123" data-end="1136">eXeLearning 3</p>
+</li>
+<li data-start="1137" data-end="1144">
+<p data-start="1139" data-end="1144">Canva</p>
+</li>
+<li data-start="1145" data-end="1153">
+<p data-start="1147" data-end="1153">Padlet</p>
+</li>
+<li data-start="1154" data-end="1164">
+<p data-start="1156" data-end="1164">Symbaloo</p>
+</li>
+<li data-start="1165" data-end="1173">
+<p data-start="1167" data-end="1173">Kahoot</p>
+</li>
+<li data-start="1174" data-end="1181">
+<p data-start="1176" data-end="1181">Teams</p>
+</li>
+<li data-start="1182" data-end="1191">
+<p data-start="1184" data-end="1191">OneNote</p>
+</li>
+<li data-start="1192" data-end="1202">
+<p data-start="1194" data-end="1202">Wordwall</p>
+</li>
+<li data-start="1203" data-end="1219">
+<p data-start="1205" data-end="1219">Liveworksheets</p>
+</li>
+</ul>
+<p data-start="932" data-end="1091"><br /></p>
+<h2 data-start="1226" data-end="1245">Recursos visuales</h2>
+<p data-start="1247" data-end="1383">Las imágenes e iconos utilizados tienen finalidad educativa y proceden de bancos de recursos libres o herramientas educativas digitales.</p>
+<p data-start="1247" data-end="1383"><br /></p>
+<h2>Descarga del proyecto<br /></h2>
+<p>El archivo editable del proyecto podrá descargarse desde la plataforma donde se publique el eXeLearning.</p>
+<p></p>
+<p style="text-align: center;"><img src="{{context_path}}/content/resources/IMAGEN 9.png" width="882" height="588" alt="AGRADECIMIENTO" /></p>
+<p data-start="688" data-end="906"><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778414943243-fgokno8fo","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1 style=\"text-align: center;\">CRÉDITOS</h1>\n<h2 data-start=\"557\" data-end=\"566\">Autoría</h2>\n<p data-start=\"568\" data-end=\"654\"><strong data-start=\"568\" data-end=\"579\">Autora:</strong><span> </span>Isabel Segado Ternero<br data-start=\"601\" data-end=\"604\" /><strong data-start=\"604\" data-end=\"616\">Materia:</strong><span> </span>Física y Química<br data-start=\"633\" data-end=\"636\" /><strong data-start=\"636\" data-end=\"646\">Nivel:</strong><span> </span>2.º ESO</p>\n<p data-start=\"568\" data-end=\"654\"><br /></p>\n<h2 data-start=\"661\" data-end=\"686\">Descripción del recurso</h2>\n<p data-start=\"688\" data-end=\"906\">Este recurso es una Situación de Aprendizaje sobre formulación química dirigida al alumnado de 2.º ESO. Incluye actividades digitales, recursos interactivos, línea temporal, instrumentos de evaluación y guía didáctica.</p>\n<p data-start=\"688\" data-end=\"906\"><br /></p>\n<h2 data-start=\"913\" data-end=\"930\">Licencia de uso</h2>\n<p data-start=\"932\" data-end=\"1091\">Este recurso se publica bajo licencia Creative Commons BY-NC-SA, permitiendo compartir y adaptar el material con reconocimiento de autoría y sin uso comercial.</p>\n<p data-start=\"932\" data-end=\"1091\"><br /></p>\n<h2 data-start=\"1098\" data-end=\"1119\">Recursos utilizados</h2>\n<ul data-start=\"1121\" data-end=\"1219\">\n<li data-start=\"1121\" data-end=\"1136\">\n<p data-start=\"1123\" data-end=\"1136\">eXeLearning 3</p>\n</li>\n<li data-start=\"1137\" data-end=\"1144\">\n<p data-start=\"1139\" data-end=\"1144\">Canva</p>\n</li>\n<li data-start=\"1145\" data-end=\"1153\">\n<p data-start=\"1147\" data-end=\"1153\">Padlet</p>\n</li>\n<li data-start=\"1154\" data-end=\"1164\">\n<p data-start=\"1156\" data-end=\"1164\">Symbaloo</p>\n</li>\n<li data-start=\"1165\" data-end=\"1173\">\n<p data-start=\"1167\" data-end=\"1173\">Kahoot</p>\n</li>\n<li data-start=\"1174\" data-end=\"1181\">\n<p data-start=\"1176\" data-end=\"1181\">Teams</p>\n</li>\n<li data-start=\"1182\" data-end=\"1191\">\n<p data-start=\"1184\" data-end=\"1191\">OneNote</p>\n</li>\n<li data-start=\"1192\" data-end=\"1202\">\n<p data-start=\"1194\" data-end=\"1202\">Wordwall</p>\n</li>\n<li data-start=\"1203\" data-end=\"1219\">\n<p data-start=\"1205\" data-end=\"1219\">Liveworksheets</p>\n</li>\n</ul>\n<p data-start=\"932\" data-end=\"1091\"><br /></p>\n<h2 data-start=\"1226\" data-end=\"1245\">Recursos visuales</h2>\n<p data-start=\"1247\" data-end=\"1383\">Las imágenes e iconos utilizados tienen finalidad educativa y proceden de bancos de recursos libres o herramientas educativas digitales.</p>\n<p data-start=\"1247\" data-end=\"1383\"><br /></p>\n<h2>Descarga del proyecto<br /></h2>\n<p>El archivo editable del proyecto podrá descargarse desde la plataforma donde se publique el eXeLearning.</p>\n<p></p>\n<p style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/IMAGEN 9.png\" width=\"882\" height=\"588\" alt=\"AGRADECIMIENTO\" /></p>\n<p data-start=\"688\" data-end=\"906\"><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
